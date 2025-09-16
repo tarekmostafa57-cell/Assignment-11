@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/media.css">
+     <link rel="stylesheet" href="css/styel.css">
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg p-5 z-3" id="z">
+  <div class="container">
+    <a class="navbar-brand d-flex ms-5" href="#"> 
+      <img src="images/logo@2x.png" class="me-3 ms-5"> 
+      <div>
+        <p class="m-0 p1 fw-bold ">Weather</p> 
+        <p class="m-0 p2 "> tagline goes here </p>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0  me-5 ">
+        <li class="nav-item me-5">
+          <a class="nav-link active  text-center text-white"  aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link text-white text-center" href="#">News</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link text-white text-center" href="#">Live cameras</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link text-white text-center" href="#">photos</a>
+        </li>
+        <li class="nav-item me-5">
+          <a class="nav-link text-white text-center" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+    <section class="py-5">
+      <div class="bg p-5">
+        <div class="container w-80">
+          <input type="text" class="p-3 text-white" id="in" oninput="search()" placeholder="Find your Location..." >
+          <button type="submit"> Find </button>
+        </div>
+      </div>
+       <div class="container w-75 ">
+                <div class="row g-0" id="ro">
+                </div>
+       </div>
+    </section>
+    <footer class="p-5">
+      <div class="container w-80">
+              <div>
+               <input type="text" class="p-3 text-white" placeholder="Enter your email to subscribe" >
+               <a href="#z"><button type="submit">Subscribe</button></a>
+               <a href="#z">
+               <i class="fa-brands fa-facebook-f me-1"></i>
+               <i class="fa-brands fa-twitter me-1"></i>
+               <i class="fa-brands fa-google-plus-g me-1"></i>
+               <i class="fa-brands fa-pinterest me-1"></i>
+               </a>    
+              
+              </div>
+               <p class="mt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+      </div>
+    </footer>
+  
+  <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/man.js"></script>
+</body>
+</html>
